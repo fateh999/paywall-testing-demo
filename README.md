@@ -34,8 +34,8 @@ A React Native app demonstrating in-app purchases and paywall integration using 
    Create a `.env` file in the project root:
 
    ```env
-   REVENUECAT_IOS_API_KEY=your_ios_api_key
-   REVENUECAT_ANDROID_API_KEY=your_android_api_key
+   EXPO_PUBLIC_REVENUECAT_IOS_API_KEY=your_ios_api_key
+   EXPO_PUBLIC_REVENUECAT_ANDROID_API_KEY=your_android_api_key
    ```
 
    Get your API keys from the [RevenueCat Dashboard](https://app.revenuecat.com/) under Project Settings → API Keys.
@@ -48,13 +48,13 @@ A React Native app demonstrating in-app purchases and paywall integration using 
 
 ## Scripts
 
-| Command          | Description                    |
-|------------------|--------------------------------|
-| `npm start`      | Start Expo dev server          |
-| `npm run ios`    | Run on iOS simulator           |
-| `npm run android`| Run on Android emulator        |
-| `npm run web`    | Run in web browser             |
-| `npm run lint`   | Run ESLint                     |
+| Command           | Description             |
+| ----------------- | ----------------------- |
+| `npm start`       | Start Expo dev server   |
+| `npm run ios`     | Run on iOS simulator    |
+| `npm run android` | Run on Android emulator |
+| `npm run web`     | Run in web browser      |
+| `npm run lint`    | Run ESLint              |
 
 ## Building with EAS
 
